@@ -1,0 +1,4 @@
+PyQt6==6.7.1
+PyQt6-Multimedia==6.7.0
+PyQt6-MultimediaWidgets==6.7.0
+pywin32==306
